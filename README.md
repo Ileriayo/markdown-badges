@@ -271,6 +271,7 @@ Deployment services.
 
 | Name           | Badge                                                                                                                                 | Markdown                                                                                                                                |
 | -------------- | ------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| Argo CD        | ![Argo CD](https://img.shields.io/badge/Argo%20CD-%23EF7B4D.svg?style=for-the-badge&logo=argo&logoColor=white)                        | `![Argo CD](https://img.shields.io/badge/Argo%20CD-%EF7B4D.svg?style=for-the-badge&logo=argo&logoColor=white)`                          |
 | Octopus Deploy | ![Octopus Deploy](https://img.shields.io/badge/octopus%20deploy-%230D80D8.svg?style=for-the-badge&logo=octopusdeploy&logoColor=white) | `![Octopus Deploy](https://img.shields.io/badge/octopus%20deploy-%230D80D8.svg?style=for-the-badge&logo=octopusdeploy&logoColor=white)` |
 
 [(Back to top)](#table-of-contents)
