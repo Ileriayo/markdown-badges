@@ -689,6 +689,7 @@ Backend frameworks and server-side libraries.
 | NestJS     | ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white)              | `![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white)`              |
 | Node.js    | ![NodeJS](https://img.shields.io/badge/node.js-%236DA55F.svg?style=for-the-badge&logo=node.js&logoColor=white)            | `![NodeJS](https://img.shields.io/badge/node.js-%236DA55F.svg?style=for-the-badge&logo=node.js&logoColor=white)`            |
 | Rails      | ![Rails](https://img.shields.io/badge/rails-%23CC0000.svg?style=for-the-badge&logo=ruby-on-rails&logoColor=white)         | `![Rails](https://img.shields.io/badge/rails-%23CC0000.svg?style=for-the-badge&logo=ruby-on-rails&logoColor=white)`         |
+| Rocket     | ![Rocket](https://img.shields.io/badge/rocket-%23D33847.svg?style=for-the-badge&logo=rocket&logoColor=white)              | `![Rocket](https://img.shields.io/badge/rocket-%23D33847.svg?style=for-the-badge&logo=rocket&logoColor=white)`              |
 | Spring     | ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white)              | `![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white)`              |
 
 [(Back to top)](#table-of-contents)
